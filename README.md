@@ -57,7 +57,8 @@ int main() {
 
 ## OUTPUT
 
-![Alt text](ex2.1.png)
+<img width="316" height="134" alt="image" src="https://github.com/user-attachments/assets/e8ac1226-9e6b-4e03-8d56-3464c89c9015" />
+
 
 
 
@@ -138,7 +139,8 @@ int main() {
 
 
 
-![Alt text](ex2.2.png)
+<img width="663" height="303" alt="image" src="https://github.com/user-attachments/assets/7f958684-a411-4279-a981-4c12cd85ae38" />
+
 
 
 
